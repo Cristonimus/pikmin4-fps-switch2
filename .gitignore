@@ -1,0 +1,9 @@
+dist/
+__pycache__/
+*.pyc
+# never commit game files or the original mod
+*.nsp
+*.xci
+*.nca
+*.nso
+*.zip
